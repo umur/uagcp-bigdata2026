@@ -1,0 +1,201 @@
+triple_id,entity,relation,value,nell_confidence,llm_confidence,oracle_correct,token_count,fallback_used
+t0000,alexis park,buildinglocatedincity,Alexis Park,0.9375,0.0,True,85,False
+t0001,overture services,agentcompeteswithagent,overture,0.984375,0.8,True,85,False
+t0002,glen rock gazette,generalizations,Glen Rock Gazette,0.944019317627,1.0,True,86,False
+t0003,streptomyces roseolilacinus,generalizations,streptomyces roseolilacinus,0.9375,1.0,True,95,False
+t0004,crowne plaza jerusalem,generalizations,Crowne Plaza Jerusalem,0.936884702044857,1.0,True,86,False
+t0005,hotel radnor,generalizations,Hotel Radnor,0.9999509241123721,1.0,True,83,False
+t0006,fort smith regional airport,generalizations,fort_smith_regional_airport,0.9999999999988728,0.8,True,88,False
+t0007,ranbaxy and cipla,generalizations,Ranbaxy and Cipla,0.9071595509536855,1.0,True,92,False
+t0008,kpxc,generalizations,kpxc tv,0.9950193134451004,0.8,True,84,False
+t0009,adobe,agentcreated,download adobe,0.9996560487286472,0.8,True,82,False
+t0010,ligation products,generalizations,ligation products,0.9644045395547881,1.0,True,83,False
+t0011,sol duc river,generalizations,sol_duc_river,0.9999999980282085,0.8,True,86,False
+t0012,qmed inc,generalizations,QMed Inc,0.9999893379034376,1.0,True,83,False
+t0013,delftia acidovorans,generalizations,delftia acidovorans,0.9999405685009525,1.0,True,93,False
+t0014,mason inn,generalizations,Mason Inn,0.9679721209554359,1.0,True,83,False
+t0015,michigan,mutualproxyfor,MIchigan,0.9375,0.8,True,84,False
+t0016,pts symptoms,generalizations,PTS symptoms,0.9357333768541104,0.8,True,81,False
+t0017,colorado,mutualproxyfor,COLORADO,0.9999999999959367,0.8,True,82,False
+t0018,leisure inn hotel and apartments,generalizations,Leisure Inn Hotel and Apartments,0.9999793247000428,1.0,True,89,False
+t0019,tetra tech inc,generalizations,tetra tech inc,0.9999998682089717,0.5,True,85,False
+t0020,radisson sas airport hotel,generalizations,Radisson SAS Airport Hotel,0.999999999997067,1.0,True,88,False
+t0021,walt disney world swan,generalizations,Walt Disney World Swan,0.9919730136066399,1.0,True,89,False
+t0022,georgetown university  s public policy institute,generalizations,Georgetown University 's Public Policy Institute,0.9999426837723739,1.0,True,93,False
+t0023,craspedoma trochoideum,haswikipediaurl,Craspedoma trochoideum,0.95,1.0,True,95,False
+t0024,quincy regional airport baldwin field,generalizations,Quincy Regional Airport-Baldwin Field,0.9999999715801793,1.0,True,92,False
+t0025,state university,schoolattendedbyperson,state_university,0.984375,0.8,True,85,False
+t0026,rincon int l film festival,generalizations,Rincon Int'l Film Festival,0.9999441485937826,0.95,True,91,False
+t0027,governor award,generalizations,governor award,0.9999683669742541,1.0,True,85,False
+t0028,nevada county air park,generalizations,Nevada County Air Park,0.992188,1.0,True,88,False
+t0029,california,locationcontainslocation,CALIFORNIA,0.9999999902354091,1.0,True,84,False
+t0030,days inn town hall casino las vegas,generalizations,Days Inn Town Hall Casino Las Vegas,0.9853791679414525,1.0,True,91,False
+t0031,liaison hotel,generalizations,Liaison hotel,0.9999950723950877,1.0,True,84,False
+t0032,des moines area community college,generalizations,Des Moines Area Community College,0.9999999868810414,1.0,True,88,False
+t0033,zhuhai airport,generalizations,Zhuhai Airport,0.9999999848222859,1.0,True,85,False
+t0034,dendrocolaptidae,generalizations,DENDROCOLAPTIDAE,0.9999973415379532,1.0,True,91,False
+t0035,pennsylvania,locatedat,pennsylvania,0.984375,1.0,True,83,False
+t0036,macarthur place,generalizations,MacArthur Place,0.93239253152944,1.0,True,84,False
+t0037,kendah house parking tower,generalizations,kendah house parking tower,0.9999291874681482,1.0,True,89,False
+t0038,sagadahoc county,generalizations,Sagadahoc County,0.9999999999982035,1.0,True,89,False
+t0039,jharkhand,statelocatedincountry,Jharkhand,0.984375,0.0,True,88,False
+t0040,white swan hotel,haswikipediaurl,White Swan Hotel,0.95,0.8,True,86,False
+t0041,otsuka america pharm,generalizations,otsuka_america_pharm,0.9999233524044391,0.8,True,88,False
+t0042,e  coil,generalizations,E. coil,0.9842123377737285,0.8,True,83,False
+t0043,la capitale,haswikipediaurl,La Capitale,0.95,0.8,True,86,False
+t0044,merck   co ,agentworkedondrug,Merck & Co.,0.96875,1.0,True,87,False
+t0045,magnetotactic bacteria,generalizations,Magnetotactic bacteria,0.9996159458673206,1.0,True,87,False
+t0046,florida art film festival,generalizations,Florida ART Film Festival,0.9983735054896277,1.0,True,86,False
+t0047,ocean drive,competeswith,OCEAN DRIVE,0.9375,1.0,True,85,False
+t0048,four seasons hotel   tower,generalizations,four_seasons_hotel___tower,0.999807449914575,0.8,True,89,False
+t0049,state university west,generalizations,university west,0.9999975751326748,0.8,True,83,False
+t0050,western illinois university,generalizations,Western Illinois University,0.9999974743758931,1.0,True,84,False
+t0051,mycobacterium neworleansense,haswikipediaurl,mycobacterium_neworleansense,0.95,0.8,True,95,False
+t0052,kjell bracke,generalizations,Kjell Bracke,0.9921875,1.0,True,88,False
+t0053,boone county airport,generalizations,boone_county_airport,0.9999999999968253,0.9,True,87,False
+t0054,the pickwick hotel,generalizations,The Pickwick Hotel,0.9525509313322642,1.0,True,85,False
+t0055,arkansas,mutualproxyfor,ARKANSAS,0.9375,0.85,True,84,False
+t0056,new zealand fairy tern,haswikipediaurl,New Zealand Fairy Tern,0.95,0.95,True,90,False
+t0057,rodeway inn fallsview,generalizations,Rodeway Inn Fallsview,0.9684333030634489,1.0,True,87,False
+t0058,spelaeornis formosus,generalizations,Spelaeornis formosus,0.9375,1.0,True,93,False
+t0059,palliohedyloidea,generalizations,Palliohedyloidea,0.9921875,1.0,True,91,False
+t0060,guayaramerin airport,generalizations,Guayaramerin Airport,0.9980425083051994,1.0,True,87,False
+t0061,fairfield inn disneyland resort,generalizations,Fairfield Inn Disneyland Resort,0.9999532944644919,1.0,True,89,False
+t0062,south carolina,mutualproxyfor,south carolina,0.9375,0.8,True,84,False
+t0063,king solomon hotel,generalizations,King Solomon hotel,0.9999999995516224,1.0,True,84,False
+t0064,mayfair hotel dubai,generalizations,Mayfair Hotel Dubai,0.9992744379696812,1.0,True,86,False
+t0065,medina executive north ryde,generalizations,Medina Executive North Ryde,0.9575066001510569,1.0,True,89,False
+t0066,streptomyces kunmingensis,generalizations,streptomyces_kunmingensis,0.9999999946059044,0.8,True,92,False
+t0067,microsoft,agentcreated,MIcrosoft,0.9990234375,0.95,True,83,False
+t0068,culture,agentcontrols,culture,0.9375,0.8,True,79,False
+t0069,malcolm mclaren,generalizations,malcolm mclaren,0.9999152439435858,1.0,True,87,False
+t0070,bk polyomavirus,generalizations,bk polyomavirus,0.9632794891143639,1.0,True,85,False
+t0071,papeete,locationlocatedwithinlocation,Papeete,0.9375,1.0,True,85,False
+t0072,capital airport,generalizations,Capital airport,0.9999999999999999,0.8,True,81,False
+t0073,israel,inverseofweaponmadeincountry,israel,0.999969482421875,0.0,True,85,False
+t0074,grand hotel saint michel,generalizations,Grand Hotel Saint Michel,0.9842448908174446,1.0,True,86,False
+t0075,wlpb,generalizations,wlpb,0.96875,0.0,True,83,False
+t0076,bourgas airport,generalizations,Bourgas airport,0.9999999999440422,1.0,True,84,False
+t0077,little lost lake creek,generalizations,Little Lost Lake Creek,0.9998660237132777,1.0,True,85,False
+t0078,robert kardashian,generalizations,robert kardashian,0.9999932097976476,0.5,True,87,False
+t0079,dania neto,generalizations,Dania Neto,0.9375,1.0,True,85,False
+t0080,kentucky,proxyof,Kentucky,0.9375,1.0,True,82,False
+t0081,erich gonzales,haswikipediaurl,Erich Gonzales,0.95,0.85,True,89,False
+t0082,limbazu,generalizations,Limbazu,0.9999847412109375,0.8,True,83,False
+t0083,wetzel county,generalizations,WETZEL COUNTY,0.9999999999994761,1.0,True,86,False
+t0084,wdtv,agentcollaborateswithagent,WDTV,0.99609375,1.0,True,85,False
+t0085,emotional responses,generalizations,emotional responses,0.945660790798618,0.8,True,83,False
+t0086,reliant stadium,locationcontainslocation,Reliant Stadium,0.9375,1.0,True,85,False
+t0087,horse creek,generalizations,horse_creek,0.9999999999999922,0.8,True,82,False
+t0088,santarus inc,generalizations,Santarus Inc,0.9999999981199769,1.0,True,85,False
+t0089,whitemark homes inc,generalizations,whitemark homes inc,0.96875,0.5,True,87,False
+t0090,m  laga film festival,generalizations,mã¡laga film festival,0.9998368642720092,0.95,True,91,False
+t0091,east railway station,generalizations,East railway station,0.9999955939458322,1.0,True,83,False
+t0092,bermondsey square hotel,generalizations,Bermondsey Square Hotel,0.9999673874178194,1.0,True,87,False
+t0093,wsym,agentbelongstoorganization,WSYM-TV,0.9991733334530822,0.8,True,85,False
+t0094,national city corp,generalizations,national city corp,0.9999827957322499,0.0,True,83,False
+t0095,agriolimacidae,generalizations,agriolimacidae,0.9990234375,1.0,True,91,False
+t0096,scranton international airport,generalizations,Scranton International Airport,0.9999990826098193,1.0,True,85,False
+t0097,west yellowstone national park,generalizations,West Yellowstone National Park,0.9410049698537661,1.0,True,86,False
+t0098,marshall aaf airport,generalizations,Marshall AAF Airport,0.9952923177167159,1.0,True,86,False
+t0099,grand central airport,generalizations,Grand Central Airport,0.9661037067880643,1.0,True,83,False
+t0100,devon,countryproducesproduct,Cabinet,0.5,0.8,False,83,False
+t0101,Mergers and Acquisitions,cityhashospital,RESEARCH,0.5,0.0,False,86,False
+t0102,Interstitial Cystitis,inverseoffooddecreasestheriskofdisease,ULCER,0.5,0.8,False,94,False
+t0103,carter,leagueplayers,justin taylor,0.5,0.0,False,83,False
+t0104,Rockefeller Family,superpartoforganization,area,0.5,0.8,False,83,False
+t0105,marketing,generalizationof,Basis,0.5,0.0,False,81,False
+t0106,southern,locationcontainslocation,2001,0.75,0.0,False,85,False
+t0107,APple,brotherof,Nazis,0.75,0.0,False,81,False
+t0108,japan,countrycities,hit,0.75,0.8,False,80,False
+t0109,download adobe,superpartoforganization,print these images,0.75,0.8,False,85,False
+t0110,Grace,writerwrotebook,John Macarthur,0.5,0.8,False,84,False
+t0111,Miles,husbandof,Keiko,0.75,0.0,False,81,False
+t0112,Ball,players,Matt Cassell,0.5,0.8,False,80,False
+t0113,apple computer,inverseofmammalinducesemotion,Take,0.5,0.0,False,86,False
+t0114,Aurora,cityattractions,Hollywood,0.75,0.0,False,83,False
+t0115,deal,players,TRAVIS,0.5,0.0,False,79,False
+t0116,china,countrycities,stuttgart,0.5,0.0,False,80,False
+t0117,Wal-Mart Stores Inc.,organizationhastopmember,sam-walton,0.75,0.95,False,89,False
+t0118,los-angeles,stadiumhometoathlete,David-Beckham,0.5,0.8,False,89,False
+t0119,Control,inverseofanimalfeedoninsect,weeks,0.5,0.0,False,84,False
+t0120,Top,inverseoftoolssuchastools,three blocks,0.5,0.0,False,85,False
+t0121,Demo,createdbyagent,CONTACT US,0.5,0.0,False,81,False
+t0122,TARGET,bodypartwithinbodypart,-or,0.5,0.0,False,82,False
+t0123,waters,organizationnamehasacronym,Cross,0.5,0.0,False,82,False
+t0124,Non-profit organization,inverseofanimalsuchasinvertebrate,,0.5,0.0,False,86,False
+t0125,china,inverseofsportfansincountry,POW,0.5,0.0,False,84,False
+t0126,companies,generalizationof,database,0.5,0.8,False,80,False
+t0127,Baker Hughes,organizationleadbyperson,officer,0.75,0.0,False,85,False
+t0128,laser,inverseofdiseasecausesphysiologicalcondition,Stretch Marks,0.5,0.0,False,88,False
+t0129,geneva,inverseofweaponmadeincountry,RACES,0.5,0.0,False,85,False
+t0130,china,countryproducesproduct,san-jose,0.5,0.0,False,83,False
+t0131,TORONTO,cityhotels,Summit,0.5,0.8,False,83,False
+t0132,laser,createdbyagent,chrysler,0.5,0.0,False,82,False
+t0133,link,scenecontainsobject,Opening,0.75,0.8,False,80,False
+t0134,TORONTO,stadiumhometoleague,Junior A,0.5,0.0,False,85,False
+t0135,japan,statehasmountain,Sakura-Jima,0.5,1.0,False,86,False
+t0136,TORONTO,citysportsteams,NorthWestern,0.5,0.0,False,84,False
+t0137,Top,inverseofmusicgenressuchasmusicgenres,Jon,0.5,0.0,False,86,False
+t0138,Top,sportsteampositionforsport,offer,0.5,0.0,False,83,False
+t0139,mylan pharmaceuticals,agentworkedondrug,acticin,0.5,0.8,False,85,False
+t0140,japan,inverseofsportschoolincountry,mystery,0.5,0.0,False,85,False
+t0141,bleeding,inverseofarterycalledartery,fewer episodes,0.5,0.0,False,87,False
+t0142,Miles,inverseofmammalsuchasmammal,Howler monkeys,0.5,0.0,False,89,False
+t0143,Grace,inverseofbankbankincountry,Great,0.5,0.0,False,83,False
+t0144,orange,colorofobject,Bob,0.5,0.0,False,80,False
+t0145,ca,inverseofagriculturalproductgrowinginstateorprovince,gas,0.5,0.0,False,89,False
+t0146,Demo,createdbyagent,CONTACT US,0.5,0.0,False,81,False
+t0147,MOTOROLA,superpartoforganization,General Instrument,0.75,0.85,False,85,False
+t0148,Huntsman,musicartistmusician,George Will,0.5,0.8,False,84,False
+t0149,china,inverseofagriculturalproductcamefromcountry,ALUMINUM,0.75,0.0,False,89,False
+t0150,Nature,inverseofagriculturalproductcomingfromvertebrate,waste,0.75,0.8,False,88,False
+t0151,winthrop,inverseofweaponmadeincountry,House,0.5,0.0,False,84,False
+t0152,APple,inverseofinvertebratefeedonfood,pollen,0.5,0.0,False,87,False
+t0153,Ball,players,kevin smith,0.5,0.0,False,80,False
+t0154,NEC Corp.,superpartoforganization,YEARS,0.5,0.0,False,84,False
+t0155,sydney,citycontainsbuilding,Southampton,0.75,0.0,False,82,False
+t0156,china,statehasmountain,nine,0.5,0.95,False,82,False
+t0157,los-angeles,citytelevisionstation,KHJ,0.5,0.8,False,85,False
+t0158,sydney,citymuseums,Home run,0.75,0.0,False,83,False
+t0159,Intel�,inverseofweaponmadeincountry,performance,0.5,0.0,False,84,False
+t0160,TORONTO,citytelevisionstation,news,0.5,0.8,False,83,False
+t0161,National Library of Medicine,inverseofpersonmovedtostateorprovince,John,0.5,0.0,False,89,False
+t0162,sydney,citylanguage,marketing,0.5,0.8,False,80,False
+t0163,X Prize Foundation,controlledbyagent,Peter Diamandis,0.75,0.95,False,87,False
+t0164,TRIALS,bodypartwithinbodypart,SYSTEM,0.75,0.0,False,84,False
+t0165,TORONTO,citytelevisionstation,news,0.5,0.8,False,83,False
+t0166,sydney,inverseofautomobilemakerdealersincountry,Mini,0.5,0.8,False,87,False
+t0167,Bradley,countryhascompanyoffice,State,0.5,0.0,False,82,False
+t0168,ca,locationcontainslocation,sacramento,0.5,0.8,False,82,False
+t0169,Lilly,agentworkedondrug,INternet,0.5,0.0,False,84,False
+t0170,Avon Products,schoolattendedbyperson,Sam,0.5,0.0,False,84,False
+t0171,los-angeles,citymuseums,Home,0.75,0.8,False,84,False
+t0172,japan,inverseofsportfansincountry,Youth,0.75,0.8,False,85,False
+t0173,TARGET,trophywonbyteam,challenges,0.5,0.0,False,82,False
+t0174,CVS,organizationnamehasacronym,CVS,0.5,1.0,False,84,False
+t0175,Massive Incorporated,acquiredby,MIcrosoft,0.75,0.0,False,83,False
+t0176,TT,stadiumhometoleague,production,0.5,0.0,False,82,False
+t0177,orange,inverseofmeatcomesfromanimal,DNS,0.5,0.0,False,84,False
+t0178,orange,colorofobject,SPOT,0.5,0.0,False,81,False
+t0179,japan,inverseofathletebeatathlete,Employer,0.5,0.0,False,84,False
+t0180,MOTOROLA,companyceo,christopher galvin,0.75,0.95,False,86,False
+t0181,DIRECTV,leagueplayers,ALABAMA,0.5,0.0,False,82,False
+t0182,ASHLAND,citymuseums,ANTHRACITE,0.5,0.8,False,85,False
+t0183,general,countryhascompanyoffice,QUALITY,0.5,0.8,False,82,False
+t0184,NATIONAL,cityaquariums,Metabolic Disease,0.5,0.0,False,84,False
+t0185,china,trophywonbyteam,Herbert,0.5,0.0,False,82,False
+t0186,TRIALS,isoneoccurrenceof,season,0.5,0.8,False,84,False
+t0187,PA,countrylanguage,world,0.5,0.0,False,79,False
+t0188,Vertex Pharmaceuticals,superpartoforganization,Aurora,0.75,0.0,False,84,False
+t0189,japan,cityradiostation,INternet,0.5,0.8,False,84,False
+t0190,orange,cityparks,Hotels,0.75,0.0,False,81,False
+t0191,Netflix,sportsteampositionreceivedathlete,daniel,0.5,0.0,False,83,False
+t0192,PA,geopoliticallocationresidenceofpersion,rich,0.5,0.0,False,84,False
+t0193,Osteoporosis,inverseofdiseasemaybecausedbydrug,adt,0.5,0.8,False,92,False
+t0194,APple,superpartoforganization,app,0.75,0.9,False,82,False
+t0195,TRIALS,isoneoccurrenceof,number,0.75,0.8,False,84,False
+t0196,bleeding,inverseoffooddecreasestheriskofdisease,ULCER,0.5,0.8,False,92,False
+t0197,msd,agentworkedondrug,Remicade,0.5,0.8,False,84,False
+t0198,Nature,inverseofdiseasecausesphysiologicalcondition,age,0.5,0.8,False,86,False
+t0199,PROSTATE,inverseoffooddecreasestheriskofdisease,age,0.75,0.8,False,90,False

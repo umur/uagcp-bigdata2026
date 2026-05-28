@@ -1,0 +1,13 @@
+arm,conf_source,seed,n_triples,fcr,committed,deferred,aborted,token_p50,token_p95,fallback_count
+UAGCP,llm,42,200,0.29771,131,3,66,85,92,0
+UAGCP,nell,42,200,0.0,100,100,0,85,92,0
+B0_NAIVE,llm,42,200,0.5,200,0,0,85,92,0
+B0_NAIVE,nell,42,200,0.5,200,0,0,85,92,0
+UAGCP,llm,43,200,0.285714,133,1,66,85,92,0
+UAGCP,nell,43,200,0.0,100,100,0,85,92,0
+B0_NAIVE,llm,43,200,0.5,200,0,0,85,92,0
+B0_NAIVE,nell,43,200,0.5,200,0,0,85,92,0
+UAGCP,llm,44,200,0.335664,143,0,57,85,95,0
+UAGCP,nell,44,200,0.0,100,100,0,85,95,0
+B0_NAIVE,llm,44,200,0.5,200,0,0,85,95,0
+B0_NAIVE,nell,44,200,0.5,200,0,0,85,95,0

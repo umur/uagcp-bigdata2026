@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# Test and coverage
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Editor and OS
+.DS_Store
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs and ephemeral output
+texput.log
+*.log
+
+# Agent state
+.omc/
+
+# Raw NELL data dumps (re-fetch via experiments/download_nell*.py)
+results/nell_beliefs*.csv
+results/nell_candidates*.csv

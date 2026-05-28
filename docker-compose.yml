@@ -1,0 +1,62 @@
+version: "3.9"
+
+# Single-entrypoint evaluation harness.
+# Usage:
+#   docker compose run eval           — Blocks A–D + E + aggregation + stats
+#   docker compose run eval-tests     — test suite only
+#   docker compose run eval-llm       — LLM validation (requires Ollama on host)
+#
+# Resource contract: 10 CPU cores, 32 GB RAM (matches Apple M1 Pro spec).
+# All evaluation is single-process, in-memory, no external services required.
+
+x-eval-base: &eval-base
+  build:
+    context: .
+    dockerfile: Dockerfile
+  volumes:
+    - ./results:/workspace/results
+  environment:
+    - PYTHONPATH=/workspace/src
+  cpus: "10"
+  mem_limit: 32g
+
+services:
+  eval:
+    <<: *eval-base
+    command: >
+      bash -c "
+        echo '=== Running test suite ===' &&
+        python -m pytest tests/ -q --tb=short &&
+        echo '=== Block A + B: run matrix ===' &&
+        python -m experiments.run_matrix &&
+        echo '=== Block C: NELL history queries ===' &&
+        python -m experiments.run_nell_history_matrix &&
+        echo '=== Block D: NELL compensation ===' &&
+        python -m experiments.run_nell_correction_matrix &&
+        echo '=== Block E: persistent backend benchmark ===' &&
+        python -m experiments.bench_persistent_backend &&
+        echo '=== Aggregating results ===' &&
+        python -m experiments.aggregate_results &&
+        echo '=== Statistical tests ===' &&
+        python -m experiments.compute_stats &&
+        echo '=== Done. Results in results/ ==='
+      "
+
+  eval-tests:
+    <<: *eval-base
+    command: python -m pytest tests/ -v --tb=short
+
+  eval-llm:
+    <<: *eval-base
+    # Requires Ollama running on the host (qwen2.5-coder:7b pulled).
+    # Set OLLAMA_HOST to override the default localhost endpoint.
+    environment:
+      - PYTHONPATH=/workspace/src
+      - OLLAMA_HOST=${OLLAMA_HOST:-http://host.docker.internal:11434}
+    network_mode: host
+    command: >
+      bash -c "
+        echo '=== LLM validation (Block C) ===' &&
+        python -m experiments.run_llm_validation --force &&
+        echo '=== Done. Results in results/t7_llm_validation.csv ==='
+      "

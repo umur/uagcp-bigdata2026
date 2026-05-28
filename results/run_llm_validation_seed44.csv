@@ -1,0 +1,201 @@
+triple_id,entity,relation,value,nell_confidence,llm_confidence,oracle_correct,token_count,fallback_used
+t0000,wtte,agentcollaborateswithagent,WTTE,0.999,0.8,True,85,False
+t0001,texas,statecontainscity,Texas,0.9627025934316062,0.95,True,82,False
+t0002,abdul rachman saleh airport,generalizations,abdul rachman saleh airport,0.999,1.0,True,93,False
+t0003,sordaria fimicola,haswikipediaurl,Sordaria fimicola,0.9540653418622038,1.0,True,91,False
+t0004,parasite trypanosoma brucei,generalizations,parasite Trypanosoma brucei,0.9918143914029873,1.0,True,97,False
+t0005,u s  bancorp,generalizations,u.s. bancorp,0.999,1.0,True,87,False
+t0006,arab screen independent film festival,generalizations,arab_screen_independent_film_festival,0.9734975616875641,0.95,True,93,False
+t0007,netflix,competeswith,Netflix,0.9383274821985387,1.0,True,81,False
+t0008,leptoceridae,generalizations,leptoceridae,0.9522306269970672,1.0,True,89,False
+t0009,shenzhen hotels,generalizations,Shenzhen hotels,0.9023918562163659,1.0,True,83,False
+t0010,valencia airport,generalizations,Valencia Airport,0.999,1.0,True,83,False
+t0011,the palace hotel,generalizations,the palace hotel,0.942436079439701,1.0,True,83,False
+t0012,hylaeochampsidae,generalizations,Hylaeochampsidae,0.891447028488957,1.0,True,91,False
+t0013,wgem,televisionstationaffiliatedwith,WGEM,0.9664880129387686,1.0,True,84,False
+t0014,pacific resort,generalizations,Pacific resort,0.9936199773313682,1.0,True,82,False
+t0015,paul,writerwrotebook,paul,0.9925277550269298,0.0,True,83,False
+t0016,halliburton,agentcollaborateswithagent,Halliburton,0.999,1.0,True,87,False
+t0017,radisson sas airport,generalizations,Radisson Sas Airport,0.9598874005313379,1.0,True,86,False
+t0018,u s  bank center,generalizations,u_s__bank_center,0.9940968973243764,0.95,True,88,False
+t0019,three pushcart prizes,generalizations,three Pushcart prizes,0.999,0.95,True,86,False
+t0020,cherokee international corp,generalizations,Cherokee International Corp,0.9920383362708757,1.0,True,85,False
+t0021,serving award,generalizations,Serving award,0.9773901592926547,1.0,True,83,False
+t0022,ma an airport,generalizations,Ma'an Airport,0.9863737562420167,0.8,True,83,False
+t0023,planning award,generalizations,Planning Award,0.942274458101288,1.0,True,82,False
+t0024,hotel hesperia tower,generalizations,hotel hesperia tower,0.999,1.0,True,85,False
+t0025,columbus port airport,generalizations,Columbus Port Airport,0.999,1.0,True,87,False
+t0026,nasdaq stock market inc,generalizations,Nasdaq Stock Market Inc,0.999,1.0,True,88,False
+t0027,basilosauridae,generalizations,Basilosauridae,0.9030278927691108,1.0,True,87,False
+t0028,north fork eagle creek,generalizations,North Fork Eagle Creek,0.999,1.0,True,85,False
+t0029,sultan mahmud badaruddin ii airport,haswikipediaurl,Sultan Mahmud Badaruddin Ii Airport,0.9198117164328862,0.8,True,101,False
+t0030,hydrogenobaculum sp  3684,generalizations,hydrogenobaculum sp. 3684,0.8886896721815681,1.0,True,101,False
+t0031,eugene leach,generalizations,Eugene Leach,0.9105095064587159,1.0,True,87,False
+t0032,ryan maxwell,generalizations,ryan maxwell,0.999,0.0,True,83,False
+t0033,sony corp,companyalsoknownas,sony-corp,0.9117782859442695,0.95,True,88,False
+t0034,sheraton grande sukhumvit,generalizations,Sheraton Grande Sukhumvit,0.9886334246422221,1.0,True,89,False
+t0035,diter hotel,generalizations,Diter Hotel,0.9217948078979638,0.8,True,83,False
+t0036,barron river,generalizations,Barron River,0.999,1.0,True,85,False
+t0037,citizens republic bancorp inc,generalizations,CITIZENS REPUBLIC BANCORP INC,0.9867463192390462,1.0,True,94,False
+t0038,tuscany,locationcontainslocation,tuscany,0.9628124242398567,1.0,True,84,False
+t0039,cavendish st  james  hotel,generalizations,Cavendish St. James' Hotel,0.999,0.95,True,96,False
+t0040,oakwood city residence hotel,generalizations,Oakwood City Residence hotel,0.9920034728027379,1.0,True,88,False
+t0041,american university of paris,generalizations,american university of paris,0.999,1.0,True,85,False
+t0042,comfort inn hotel buckingham palace,generalizations,COMFORT INN HOTEL BUCKINGHAM PALACE,0.999,1.0,True,96,False
+t0043,amara hotel,generalizations,Amara Hotel,0.999,1.0,True,83,False
+t0044,guanajuato state,generalizations,Guanajuato state,0.999,1.0,True,87,False
+t0045,royal province,generalizations,Royal Province,0.999,0.8,True,82,False
+t0046,bacteria helicobacter pylori,generalizations,bacteria helicobacter pylori,0.999,1.0,True,93,False
+t0047,gunisao river,generalizations,gunisao_river,0.999,0.8,True,86,False
+t0048,days inn jacksonville,generalizations,Days Inn Jacksonville,0.9736925174703206,1.0,True,85,False
+t0049,burnsley all suite hotel,generalizations,Burnsley All Suite Hotel,0.9292120327809924,1.0,True,89,False
+t0050,azhar university,generalizations,Azhar University,0.997323237853337,1.0,True,83,False
+t0051,the jesselton hotel,generalizations,The Jesselton Hotel,0.9948983687381597,1.0,True,87,False
+t0052,hotel colorado glenwood springs,generalizations,hotel-colorado-glenwood-springs,0.999,0.8,True,93,False
+t0053,actuant corp,generalizations,actuant corp,0.999,0.0,True,83,False
+t0054,callorhinchidae,generalizations,Callorhinchidae,0.959278457774061,1.0,True,89,False
+t0055,staphylococcus caprae,haswikipediaurl,staphylococcus caprae,0.9474698301158768,1.0,True,95,False
+t0056,los angeles,competeswith,los-angeles,0.9403379325289516,1.0,True,85,False
+t0057,radisson sas portman hotel london,generalizations,radisson-sas-portman-hotel-london,0.9864263724864238,0.95,True,96,False
+t0058,the sutton place,generalizations,the sutton place,0.9507755320697925,0.8,True,85,False
+t0059,girona province,generalizations,Girona province,0.9711745219130539,1.0,True,85,False
+t0060,matamata airport,generalizations,matamata airport,0.999,1.0,True,85,False
+t0061,montana state university great falls college of technology,generalizations,Montana State University-Great Falls College of Technology,0.9878522152709323,1.0,True,96,False
+t0062,energy calculations,generalizations,Energy calculations,0.854451383640663,1.0,True,81,False
+t0063,people s choice award,generalizations,People’s Choice Award,0.999,1.0,True,85,False
+t0064,harbin university of science and technology,generalizations,harbin university of science and technology,0.999,1.0,True,91,False
+t0065,express by holiday inn cambridge,generalizations,express by holiday inn cambridge,0.999,0.8,True,89,False
+t0066,california,proxyof,CALIFORNIA,0.999,1.0,True,83,False
+t0067,gunbroker com,generalizations,GunBroker.com,0.9315127914759697,1.0,True,83,False
+t0068,round creek,generalizations,Round Creek,0.999,1.0,True,81,False
+t0069,rf micro devices inc,generalizations,RF MICRO DEVICES INC,0.999,1.0,True,86,False
+t0070,st  regis hotel,generalizations,st. regis hotel,0.9436037573440179,1.0,True,87,False
+t0071,best off broadway musical,generalizations,Best Off-Broadway Musical,0.9608071057767071,0.85,True,89,False
+t0072,cell extracts,generalizations,Cell extracts,0.9227047167567407,1.0,True,81,False
+t0073,fairfield county,generalizations,Fairfield county,0.9984607756354628,1.0,True,83,False
+t0074,heart  o  chicago motel,generalizations,Heart 'O' Chicago Motel,0.972350801997034,1.0,True,90,False
+t0075,al ghurair lake residential tower,generalizations,Al Ghurair Lake Residential Tower,0.9904841396094964,1.0,True,91,False
+t0076,france,winneringame,france,0.9639181993243735,1.0,True,82,False
+t0077,anchorage inn charleston,generalizations,Anchorage Inn Charleston,0.9536584282247781,1.0,True,87,False
+t0078,lake worth herald and coastal observer,generalizations,Lake Worth Herald and Coastal Observer,0.999,1.0,True,89,False
+t0079,compton petroleum corp,haswikipediaurl,compton petroleum corp,0.9469046765069624,0.0,True,87,False
+t0080,home mechanix,generalizations,Home Mechanix,0.9070022638917826,0.8,True,83,False
+t0081,grand hyatt jakarta,generalizations,Grand Hyatt Jakarta,0.9218987203659482,1.0,True,86,False
+t0082,nakheel metro station,generalizations,Nakheel Metro Station,0.9739747868902262,1.0,True,86,False
+t0083,andean potato mottle virus,haswikipediaurl,andean potato mottle virus,0.9106305944989659,1.0,True,91,False
+t0084,hotel omni mont royal,generalizations,HOTEL OMNI MONT-ROYAL,0.9945973523029658,1.0,True,92,False
+t0085,best western shaftesbury hotel piccadilly,generalizations,Best Western Shaftesbury Hotel Piccadilly,0.999,1.0,True,95,False
+t0086,seattle mariners,inverseofathleteledsportsteam,mariners,0.9358185991925897,0.8,True,87,False
+t0087,la mole airport,generalizations,La Mole Airport,0.9833353846223623,1.0,True,84,False
+t0088,zita debreceni,generalizations,Zita Debreceni,0.9502378520065361,1.0,True,87,False
+t0089,vanda pharmaceuticals inc,generalizations,vanda pharmaceuticals inc,0.9524332635697299,1.0,True,87,False
+t0090,paxtang park,generalizations,Paxtang Park,0.999,1.0,True,87,False
+t0091,king william county,generalizations,King William County,0.9544148163780124,1.0,True,84,False
+t0092,virginia,inverseofagriculturalproductgrowinginstateorprovince,VIRGINIA,0.9953584496619807,0.85,True,95,False
+t0093,al marj,generalizations,Al Marj,0.9104869300556315,1.0,True,83,False
+t0094,coruh river,generalizations,Coruh river,0.9923766132436995,1.0,True,83,False
+t0095,hbs alumni bulletin,generalizations,HBS Alumni Bulletin,0.9916982726434613,1.0,True,85,False
+t0096,fox,agentcontrols,FOX News Network,0.9753207816268514,0.95,True,82,False
+t0097,wmht,subpartoforganization,WMHT TV,0.999,0.8,True,84,False
+t0098,wisconsin,statecontainscity,wisconsin,0.9934830168902171,0.0,True,82,False
+t0099,newcastle international airport,generalizations,Newcastle International Airport,0.999,1.0,True,85,False
+t0100,TORONTO,companiesheadquarteredhere,forest,0.7392094565296324,0.0,False,83,False
+t0101,PA,organizationhasperson,Yasser Arafat,0.7690531761447268,0.95,False,85,False
+t0102,link,inverseofawardtrophytournamentisthechampionshipgameofthenationalsport,Lecture,0.5024249811781706,0.0,False,94,False
+t0103,section,shapeofobject,Script,0.487425636264136,0.8,False,80,False
+t0104,TORONTO,countryofpersondeath,angela,0.4867069561246643,0.0,False,84,False
+t0105,APple,personhasparent,mary,0.4593272041579224,0.0,False,81,False
+t0106,section,citymuseums,federation,0.5225018064387347,0.8,False,82,False
+t0107,ELECTRONIC DATA SYSTEMS,organizationnamehasacronym,EDS,0.49345228864025636,0.95,False,90,False
+t0108,TORONTO,organizationhasperson,josh_towers,0.7628751373445307,0.8,False,85,False
+t0109,author,sportsteampositionathlete,Li,0.5352462716401962,0.0,False,81,False
+t0110,Gate Pharmaceuticals,inverseofprofessionactsatthesameareaofpoliticissue,drives,0.4861337019650844,0.0,False,91,False
+t0111,Netflix,televisioncompanyaffiliate,Sky,0.4817061124930764,0.0,False,80,False
+t0112,ANGUS,isoneoccurrenceof,FIELDS,0.4895978167750669,0.0,False,83,False
+t0113,GATEWAY,musicartistmusician,Little,0.5132268486048631,0.8,False,83,False
+t0114,sydney,locationcontainslocation,MARVEL,0.7621670689737456,0.0,False,82,False
+t0115,orion,personhasfather,Mike,0.5033983047468097,0.0,False,81,False
+t0116,los-angeles,citycapitalofstate,Colorado river,0.5007701656302167,0.0,False,85,False
+t0117,TORONTO,companiesheadquarteredhere,Skyline,0.5193830419708166,0.0,False,84,False
+t0118,Environmental,personterminatedbyorganization,careers,0.5188042561830475,0.0,False,82,False
+t0119,NATIONAL,leagueteams,Canadian Forces College,0.7714334888042761,0.8,False,84,False
+t0120,metabolic syndrome,inverseoffooddecreasestheriskofdisease,Programs,0.48180765443136536,0.0,False,92,False
+t0121,link,inverseofbacteriaisthecausativeagentofphysiologicalcondition,staphylococcus,0.7690261725118502,0.8,False,95,False
+t0122,PA,inverseofagriculturalproductgrowinginstateorprovince,gas,0.4866083589483333,0.0,False,89,False
+t0123,sydney,cityofpersonbirth,CATHEDRAL,0.5051079279487782,0.0,False,85,False
+t0124,los-angeles,inverseofathleteledsportsteam,Jon Rauch,0.7566008907605504,0.0,False,88,False
+t0125,waters,inverseofagriculturalproductgrowninlandscapefeature,treat,0.49309189461230873,0.8,False,88,False
+t0126,china,inverseofbankbankincountry,eastern,0.5144604453803059,0.8,False,84,False
+t0127,china,inverseofsportschoolincountry,Ethanol,0.47414700372085583,0.0,False,84,False
+t0128,Ball,equipmentusedbysport,Description,0.7661434977853953,0.8,False,82,False
+t0129,graduate,schoolattendedbyperson,Savage,0.5125516281124867,0.8,False,83,False
+t0130,TORONTO,inverseofpersonmovedtostateorprovince,Mae,0.5450312643154739,0.0,False,89,False
+t0131,Orphan,agentworkedondrug,Cystagon,0.49058961921024113,0.0,False,84,False
+t0132,Business/Management,inverseofacademicfieldsuchasacademicfield,sciences,0.5071131326992419,0.8,False,88,False
+t0133,abbott laboratories,superpartoforganization,SYNTHROID,0.5020116932390248,0.95,False,87,False
+t0134,salt-lake-city,inverseofbankbankincountry,Winter Olympic,0.5098538612101353,0.0,False,87,False
+t0135,hewlett packard,superpartoforganization,Compaq Computer,0.7580105424228805,0.95,False,89,False
+t0136,forest,inverseofagriculturalproductgrowninlandscapefeature,AMPHIBIANS,0.5374127425387328,0.8,False,91,False
+t0137,MERCK and CO,organizationhastopmember,Federal Court of Appeal,0.49129022530307365,0.0,False,88,False
+t0138,Lennar Corporation,organizationhasagent,Stuart Miller,0.7219467783473646,0.8,False,85,False
+t0139,japan,citysportsteams,Kurume University,0.5086655940961556,0.8,False,85,False
+t0140,Intel�,organizationhastopmember,steve_wozniak,0.4661793977903074,0.95,False,89,False
+t0141,IBM,companyceo,Steve,0.7413789175888742,0.0,False,80,False
+t0142,Axia NetMedia Corporation,organizationleadbyperson,Arthur Price,0.7758675782345208,0.8,False,87,False
+t0143,HARRIS,husbandof,Max,0.49071864656242126,0.0,False,81,False
+t0144,china,inverseofagriculturalproductcamefromcountry,Rugs,0.7653840214604762,0.0,False,87,False
+t0145,leukemia,inverseoffooddecreasestheriskofdisease,berry,0.5170286321427338,0.0,False,91,False
+t0146,ca,inverseofagriculturalproductgrowinginstateorprovince,gas,0.5269845002390843,0.0,False,89,False
+t0147,GE Aviation,companyceo,David Joyce,0.7563354621692326,0.95,False,83,False
+t0148,cargill,publicationwritesabout,John,0.49399851268082756,0.8,False,82,False
+t0149,companies,animalpredators,Providers,0.7382373007605042,0.0,False,80,False
+t0150,NEC Corp.,cityhotels,crown-plaza,0.47531744370929246,0.8,False,85,False
+t0151,TREATMENTS,inverseofbakedgoodservedwithbeverage,Winter,0.48945770479995415,0.0,False,88,False
+t0152,Ball,players,Ryan Tannehill,0.492217673679205,0.85,False,82,False
+t0153,metlife inc,organizationnamehasacronym,Met,0.49870020016408234,0.95,False,85,False
+t0154,china,countrystates,united kingdom,0.46920289628397094,0.0,False,85,False
+t0155,MALAYSIAN,isshorterthan,Life,0.7648958412623076,0.0,False,84,False
+t0156,Sprint Nextel Corporation,agentworkedondrug,SPRINT,0.4977879195734725,0.0,False,87,False
+t0157,硅锂合金,countrylanguage,Лещ,0.4667900002861927,0.0,False,82,False
+t0158,AVERY DENNISON,agentworkedondrug,avery,0.5378299749821229,0.0,False,85,False
+t0159,Holly,coachesathlete,karen,0.5088657439500531,0.8,False,81,False
+t0160,china,inverseofcountriessuchascountries,.uk,0.5032808982708825,0.8,False,86,False
+t0161,los-angeles,countrycapital,internal,0.5011280028991609,0.0,False,82,False
+t0162,china,inverseofbankbankincountry,ecobank,0.7439513597994919,0.0,False,85,False
+t0163,section,geopoliticallocationcontainscity,san-jose,0.4730637148918646,0.8,False,83,False
+t0164,node,bodypartwithinbodypart,Point,0.500430681742413,0.8,False,82,False
+t0165,companies,cityleadbyperson,Population,0.5115652315897179,0.8,False,82,False
+t0166,EMC Corporation,organizationleadbyperson,roger marino,0.506094788248476,0.8,False,87,False
+t0167,MA,inverseofprofessionactsatthesameareaofpoliticissue,Trace,0.48181440200892023,0.0,False,89,False
+t0168,companies,cityhastransportation,Rimini,0.49388215999181506,0.8,False,85,False
+t0169,TORONTO,geopoliticallocationresidenceofpersion,RESEARCH,0.4877927139349222,0.8,False,87,False
+t0170,los-angeles,cityhascompanyoffice,Northrop grumman,0.725835791893137,0.95,False,89,False
+t0171,Eli Lilly,agentworkedondrug,drenison,0.47828033642096096,0.8,False,85,False
+t0172,Colgate,organizationleadbyperson,Ian M. Cook,0.6957716230382428,0.8,False,86,False
+t0173,Control,inverseofanimalsuchasinsect,ARTicles,0.4764602835363827,0.0,False,84,False
+t0174,orange,countryhascitizen,Enter,0.4964303229905287,0.0,False,81,False
+t0175,link,femalecanbethesameascomedian,relationships,0.5066799623002247,0.8,False,85,False
+t0176,III,objectcontainsobject,Processor,0.4944951253934339,0.8,False,80,False
+t0177,plough,stadiumhometoathlete,Shoulder,0.48801185822254545,0.0,False,84,False
+t0178,PA,cityoforganizationheadquarters,time warner,0.5011396445308411,0.8,False,84,False
+t0179,shire,agentworkedondrug,pentasa,0.5228128517148144,0.8,False,82,False
+t0180,Control,cityoforganizationheadquarters,Top,0.48230785903046647,0.0,False,82,False
+t0181,Miles,husbandof,Keiko,0.7595455448026214,0.0,False,81,False
+t0182,NATIONAL,cityoforganizationheadquarters,The Hollywood Reporter,0.5031910547053358,0.8,False,85,False
+t0183,immunex,agentworkedondrug,enbrel,0.5102520341705941,0.95,False,86,False
+t0184,JOHNSON,citymuseums,CENTER,0.5471256058068109,0.0,False,84,False
+t0185,continental,cityofpersonbirth,development,0.48639124371304715,0.8,False,81,False
+t0186,apple computer,inverseofpersonmovedtostateorprovince,Cheryl,0.49067531945456927,0.0,False,88,False
+t0187,japan,companiesheadquarteredhere,ihi,0.7348408250593306,0.0,False,83,False
+t0188,Cypress Semiconductor Corp.,inverseofplantincludeplant,Cones,0.5236989403306734,0.0,False,86,False
+t0189,japan,inverseofsportfansincountry,CONTACT US,0.48512694247839866,0.0,False,85,False
+t0190,XEROX Corporation,inverseofarteryarisesfromartery,future,0.47864888464854827,0.0,False,88,False
+t0191,LIBERTY MEDIA CORP,companyceo,Malone,0.7768229585036893,0.95,False,87,False
+t0192,laser,concepthasprerequisite,wrinkles,0.5272073272709259,0.0,False,85,False
+t0193,Ball,equipmentusedbysport,CREAM,0.7302575370515263,0.0,False,83,False
+t0194,Edwards,musicartistmusician,Wood,0.5107281994708136,0.8,False,82,False
+t0195,japan,countryhascompanyoffice,stock-exchange,0.49671538705035356,0.95,False,85,False
+t0196,salt-lake-city,inverseofagriculturalproductgrowinginstateorprovince,Tesoro,0.4868506352036602,0.0,False,93,False
+t0197,Netflix,televisioncompanyaffiliate,Sky,0.5269585557320582,0.0,False,80,False
+t0198,SBC,acquiredby,starbucks,0.7364145534045109,0.95,False,82,False
+t0199,rheumatoid Arthritis,bodypartwithinbodypart,SYSTEM,0.7597352619504321,0.95,False,88,False
